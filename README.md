@@ -1,3 +1,13 @@
+## 🔒 Privacy Policy
+
+WordAssist does not collect personal data, track usage, or share information with third parties.  
+All gameplay happens entirely on your device.  
+No analytics, no ads, no external data connections.
+
+This app complies with Apple’s App Store privacy requirements.
+
+
+
 # WordAssist – Support
 
 Welcome to the support page for **WordAssist**, your personal Wordle coach and practice companion.
